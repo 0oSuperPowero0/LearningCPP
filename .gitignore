@@ -1,0 +1,19 @@
+# exeptions for Visual Studio
+*.sln
+*.exe
+
+# exeptions for C++ build output
+build/
+Debug/
+Release/
+x64/
+x86/
+
+# C++ temporary files
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# Windows specific files
+Thumbs.db
